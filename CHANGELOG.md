@@ -3,6 +3,16 @@
 All notable changes to Banana Kana. Releases are built by GitHub Actions when `VERSION` changes on `main`;
 the release notes come from the matching section below.
 
+
+## 0.9.0-cn.1
+
+适用于运行 BananaOS 的 Anbernic RG DS Plus 和 RG DS。基于上游 0.9.0 制作，保留日语假名、罗马音和笔顺示范。
+
+- 新增简体中文界面、练习反馈、成就说明、224 条假名记忆提示和 395 个单词的中文释义。
+- 启动时跟随 BananaOS 菜单语言，简体中文以外的语言默认显示英文。内附精简中文字体。
+- 下载 **BananaKana-0.9.0-cn.1-aarch64.zip**，将压缩包内容解压到存储卡的 `roms/ports/`，从 Ports 打开 Banana Kana。更新时覆盖原应用，学习进度保留。
+- 本包为社区汉化构建，尚未在实体掌机上验证。下方 Source code 为源码，无需下载。
+
 ## 0.9.0 - 2026-11-21
 
 - New app icon: Kitsu, with her suzu bell and a big swooping tail, on a cream tile with an あ badge. The Ports shelf

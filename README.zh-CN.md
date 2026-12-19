@@ -14,4 +14,4 @@ Banana Kana 是适用于 BananaOS 双屏掌机 RG DS Plus 和 RG DS 的日语假
 
 如需单独指定语言，可在启动脚本的第一行下方添加 `export KT_LANG=zh-cn`。改为 `export KT_LANG=en` 可固定使用英文，删除这一行即可恢复跟随系统。
 
-[项目介绍、操作说明与构建方法（英文）](README.md)
+[项目介绍、操作说明与构建方法（英文）](README.en.md)
